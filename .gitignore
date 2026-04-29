@@ -1,0 +1,17 @@
+.vscode/*
+!.vscode/launch.json
+*/**/.vscode
+HELP.md
+build
+
+### Mac OS ###
+.DS_Store
+
+data/pubchem_cid_4_patent.csv
+
+### Python ###
+.venv
+*.pyc
+*__pycache__*
+.ipynb_checkpoints/
+.micromamba
